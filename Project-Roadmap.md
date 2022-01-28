@@ -14,7 +14,7 @@ Project roadmap
 1. Graph-kernel Operator
 
 * Utils for emulation
-1. TBD
+1. TBD (check)
 2. TBD
 
 * Infrastructure
