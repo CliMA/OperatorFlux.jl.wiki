@@ -6,9 +6,8 @@ Project roadmap
 * Spectral operators
 1. Nd Fast Fourier Transform (check)
 2. Nd Chebyshev Transform (check)
-3. Nd Legendre Transform
-4. Spectral Element Transform
-5. Multi-wavelet Transform
+3. Spectral Element Transform (check)
+4. Multi-wavelet Transform
 
 * Other operators
 1. Graph-kernel Operator
